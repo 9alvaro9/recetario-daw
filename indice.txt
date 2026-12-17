@@ -1,0 +1,6 @@
+ÍNDICE DEL RECETARIO DE 1º DAW
+
+Añade tu receta en una línea nueva AL FINAL del fichero, con este formato:
+Nombre de la receta | recetas/nombre-del-fichero.txt | @tu-usuario
+
+Tortilla de patatas | recetas/tortilla-de-patatas-profe.txt | @JaviC-dev

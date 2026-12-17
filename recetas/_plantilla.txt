@@ -1,0 +1,16 @@
+RECETA: Nombre de la receta
+Autor: @tu-usuario
+Raciones: 
+Tiempo: 
+Dificultad: fácil / media / difícil
+
+INGREDIENTES
+- 
+- 
+
+PREPARACIÓN
+1. 
+2. 
+
+CONSEJO
+
