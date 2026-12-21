@@ -6,3 +6,4 @@ Nombre de la receta | recetas/nombre-del-fichero.txt | @tu-usuario
 Tortilla de patatas | recetas/tortilla-de-patatas.txt | @JaviC-dev
 Curry Japonés | recetas/curry-japones-mayordomo-alu.txt | @Mayordomo-alu
 Nigiris Salmón | recetas/nigiris-salmon-Richard.txt | @Richard
+Croquetas de jamón | recetas/croquetas-de-jamon-9alvaro9.txt | @9alvaro9
