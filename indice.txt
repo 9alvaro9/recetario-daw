@@ -5,4 +5,5 @@ Nombre de la receta | recetas/nombre-del-fichero.txt | @tu-usuario
 
 Tortilla de patatas | recetas/tortilla-de-patatas.txt | @JaviC-dev
 Curry Japonés | recetas/curry-japones-mayordomo-alu.txt | @Mayordomo-alu
+Nigiris Salmón | recetas/nigiris-salmon-Richard.txt | @Richard
 Hamburguesa | recetas/Hamburguesa-Marcos.txt | @Marcos
